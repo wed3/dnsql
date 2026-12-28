@@ -1,0 +1,489 @@
+
+========== dnsql ==========
+--- single outstanding query ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 1 -l 3
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:40:43 2026
+[Status] Stopping after 3.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         23848
+  Queries completed:    23848 (100.00%)
+  Queries lost:         0 (0.00%)
+
+  Response codes:       NOERROR 23848 (100.00%)
+  Average packet size:  request 30, response 46
+  Run time (s):         3.000093
+  Queries per second:   7949.086912
+
+  Average Latency (s):  0.000092 (min 0.000083, max 0.000479)
+  Latency StdDev (s):   0.000010
+
+--- target: 5000 qps ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 256 -l 5 -Q 5000
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:40:46 2026
+[Status] Stopping after 5.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         25000
+  Queries completed:    25000 (100.00%)
+  Queries lost:         0 (0.00%)
+
+  Response codes:       NOERROR 25000 (100.00%)
+  Average packet size:  request 30, response 46
+  Run time (s):         5.000110
+  Queries per second:   4999.890002
+
+  Average Latency (s):  0.000097 (min 0.000085, max 0.001480)
+  Latency StdDev (s):   0.000030
+
+--- target: 15000 qps ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 256 -l 5 -Q 15000
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:40:51 2026
+[Status] Stopping after 5.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         58604
+  Queries completed:    58157 (99.24%)
+  Queries lost:         447 (0.76%)
+
+  Response codes:       NOERROR 58157 (100.00%)
+  Average packet size:  request 30, response 46
+  Run time (s):         5.013470
+  Queries per second:   11600.149198
+
+  Average Latency (s):  0.014280 (min 0.000120, max 0.022508)
+  Latency StdDev (s):   0.001143
+
+--- target: 50000 qps ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 256 -l 5 -Q 50000
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:40:56 2026
+[Status] Stopping after 5.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         59451
+  Queries completed:    59004 (99.25%)
+  Queries lost:         447 (0.75%)
+
+  Response codes:       NOERROR 59004 (100.00%)
+  Average packet size:  request 30, response 46
+  Run time (s):         5.014061
+  Queries per second:   11767.706855
+
+  Average Latency (s):  0.014153 (min 0.000219, max 0.018325)
+  Latency StdDev (s):   0.000599
+
+--- unrestricted throughput ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 256 -l 5
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:41:02 2026
+[Status] Stopping after 5.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         60160
+  Queries completed:    59714 (99.26%)
+  Queries lost:         446 (0.74%)
+
+  Response codes:       NOERROR 59714 (100.00%)
+  Average packet size:  request 30, response 46
+  Run time (s):         5.014032
+  Queries per second:   11909.377523
+
+  Average Latency (s):  0.014001 (min 0.000322, max 0.021637)
+  Latency StdDev (s):   0.000730
+
+
+========== bind ==========
+--- single outstanding query ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 1 -l 3
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:41:08 2026
+[Status] Stopping after 3.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         104637
+  Queries completed:    104637 (100.00%)
+  Queries lost:         0 (0.00%)
+
+  Response codes:       NOERROR 104637 (100.00%)
+  Average packet size:  request 30, response 46
+  Run time (s):         3.000101
+  Queries per second:   34877.825780
+
+  Average Latency (s):  0.000014 (min 0.000011, max 0.001842)
+  Latency StdDev (s):   0.000014
+
+--- target: 5000 qps ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 256 -l 5 -Q 5000
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:41:11 2026
+[Status] Stopping after 5.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         25000
+  Queries completed:    25000 (100.00%)
+  Queries lost:         0 (0.00%)
+
+  Response codes:       NOERROR 25000 (100.00%)
+  Average packet size:  request 30, response 46
+  Run time (s):         5.000106
+  Queries per second:   4999.894002
+
+  Average Latency (s):  0.000023 (min 0.000014, max 0.001718)
+  Latency StdDev (s):   0.000037
+
+--- target: 15000 qps ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 256 -l 5 -Q 15000
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:41:16 2026
+[Status] Stopping after 5.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         75000
+  Queries completed:    75000 (100.00%)
+  Queries lost:         0 (0.00%)
+
+  Response codes:       NOERROR 75000 (100.00%)
+  Average packet size:  request 30, response 46
+  Run time (s):         5.000089
+  Queries per second:   14999.733005
+
+  Average Latency (s):  0.000016 (min 0.000012, max 0.001558)
+  Latency StdDev (s):   0.000027
+
+--- target: 50000 qps ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 256 -l 5 -Q 50000
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:41:21 2026
+[Status] Stopping after 5.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         249987
+  Queries completed:    249987 (100.00%)
+  Queries lost:         0 (0.00%)
+
+  Response codes:       NOERROR 249987 (100.00%)
+  Average packet size:  request 30, response 46
+  Run time (s):         5.000032
+  Queries per second:   49997.080019
+
+  Average Latency (s):  0.000027 (min 0.000013, max 0.001860)
+  Latency StdDev (s):   0.000049
+
+--- unrestricted throughput ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 256 -l 5
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:41:26 2026
+[Status] Stopping after 5.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         899390
+  Queries completed:    898978 (99.95%)
+  Queries lost:         412 (0.05%)
+
+  Response codes:       NOERROR 898978 (100.00%)
+  Average packet size:  request 30, response 46
+  Run time (s):         5.000871
+  Queries per second:   179764.285062
+
+  Average Latency (s):  0.000936 (min 0.000014, max 0.003475)
+  Latency StdDev (s):   0.000139
+
+
+========== dnsmasq ==========
+--- single outstanding query ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 1 -l 3
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:41:32 2026
+[Status] Stopping after 3.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         7874
+  Queries completed:    7874 (100.00%)
+  Queries lost:         0 (0.00%)
+
+  Response codes:       NOERROR 7874 (100.00%)
+  Average packet size:  request 30, response 87
+  Run time (s):         3.000073
+  Queries per second:   2624.602801
+
+  Average Latency (s):  0.000012 (min 0.000009, max 0.000903)
+  Latency StdDev (s):   0.000016
+
+--- target: 5000 qps ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 256 -l 5 -Q 5000
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:41:35 2026
+[Status] Stopping after 5.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         25000
+  Queries completed:    25000 (100.00%)
+  Queries lost:         0 (0.00%)
+
+  Response codes:       NOERROR 25000 (100.00%)
+  Average packet size:  request 30, response 87
+  Run time (s):         5.000085
+  Queries per second:   4999.915001
+
+  Average Latency (s):  0.000020 (min 0.000011, max 0.001108)
+  Latency StdDev (s):   0.000028
+
+--- target: 15000 qps ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 256 -l 5 -Q 15000
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:41:40 2026
+[Status] Stopping after 5.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         75000
+  Queries completed:    75000 (100.00%)
+  Queries lost:         0 (0.00%)
+
+  Response codes:       NOERROR 75000 (100.00%)
+  Average packet size:  request 30, response 87
+  Run time (s):         5.000076
+  Queries per second:   14999.772003
+
+  Average Latency (s):  0.000013 (min 0.000010, max 0.001670)
+  Latency StdDev (s):   0.000013
+
+--- target: 50000 qps ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 256 -l 5 -Q 50000
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:41:45 2026
+[Status] Stopping after 5.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         249995
+  Queries completed:    249995 (100.00%)
+  Queries lost:         0 (0.00%)
+
+  Response codes:       NOERROR 249995 (100.00%)
+  Average packet size:  request 30, response 87
+  Run time (s):         5.000014
+  Queries per second:   49998.860003
+
+  Average Latency (s):  0.000025 (min 0.000009, max 0.001837)
+  Latency StdDev (s):   0.000070
+
+--- unrestricted throughput ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 256 -l 5
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:41:50 2026
+[Status] Stopping after 5.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         939597
+  Queries completed:    939150 (99.95%)
+  Queries lost:         447 (0.05%)
+
+  Response codes:       NOERROR 939150 (100.00%)
+  Average packet size:  request 30, response 87
+  Run time (s):         5.000791
+  Queries per second:   187800.289994
+
+  Average Latency (s):  0.000871 (min 0.000035, max 0.002850)
+  Latency StdDev (s):   0.000042
+
+
+========== coredns ==========
+--- single outstanding query ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 1 -l 3
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:41:56 2026
+[Status] Stopping after 3.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         28213
+  Queries completed:    28213 (100.00%)
+  Queries lost:         0 (0.00%)
+
+  Response codes:       NOERROR 28213 (100.00%)
+  Average packet size:  request 30, response 99
+  Run time (s):         3.000022
+  Queries per second:   9404.264369
+
+  Average Latency (s):  0.000023 (min 0.000016, max 0.001861)
+  Latency StdDev (s):   0.000029
+
+--- target: 5000 qps ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 256 -l 5 -Q 5000
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:41:59 2026
+[Status] Stopping after 5.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         25000
+  Queries completed:    25000 (100.00%)
+  Queries lost:         0 (0.00%)
+
+  Response codes:       NOERROR 25000 (100.00%)
+  Average packet size:  request 30, response 99
+  Run time (s):         5.000077
+  Queries per second:   4999.923001
+
+  Average Latency (s):  0.000058 (min 0.000021, max 0.015158)
+  Latency StdDev (s):   0.000556
+
+--- target: 15000 qps ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 256 -l 5 -Q 15000
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:42:04 2026
+[Status] Stopping after 5.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         75000
+  Queries completed:    75000 (100.00%)
+  Queries lost:         0 (0.00%)
+
+  Response codes:       NOERROR 75000 (100.00%)
+  Average packet size:  request 30, response 99
+  Run time (s):         5.000098
+  Queries per second:   14999.706006
+
+  Average Latency (s):  0.000027 (min 0.000018, max 0.001680)
+  Latency StdDev (s):   0.000044
+
+--- target: 50000 qps ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 256 -l 5 -Q 50000
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:42:09 2026
+[Status] Stopping after 5.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         249983
+  Queries completed:    249983 (100.00%)
+  Queries lost:         0 (0.00%)
+
+  Response codes:       NOERROR 249983 (100.00%)
+  Average packet size:  request 30, response 99
+  Run time (s):         5.000044
+  Queries per second:   49996.160034
+
+  Average Latency (s):  0.000099 (min 0.000013, max 0.003601)
+  Latency StdDev (s):   0.000192
+
+--- unrestricted throughput ---
+DNS Performance Testing Tool
+Version 2.16.0
+
+[Status] Command line: dnsperf -s 127.0.0.1 -p 55353 -d /tmp/tmp.NJRQmXkLHo/queries.txt -t 1 -q 256 -l 5
+[Status] Sending queries (to 127.0.0.1:55353)
+[Status] Started at: Sun Dec 27 22:42:14 2026
+[Status] Stopping after 5.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         405601
+  Queries completed:    405426 (99.96%)
+  Queries lost:         175 (0.04%)
+
+  Response codes:       NOERROR 405426 (100.00%)
+  Average packet size:  request 30, response 99
+  Run time (s):         5.002201
+  Queries per second:   81049.522000
+
+  Average Latency (s):  0.002722 (min 0.000024, max 0.005359)
+  Latency StdDev (s):   0.000449
+
+benchmark complete
